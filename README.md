@@ -1,3 +1,5 @@
+<a id="russian"></a>
+
 <p align="center">
   <img src="media/avelir.png" alt="Avelir" width="100%">
 </p>
@@ -13,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#windows">Windows</a> · <a href="#android">Android</a> · <a href="#linux">Linux</a> · <a href="#start">Как подключиться</a> · <a href="#english">English</a>
+  <a href="#windows">Windows</a>&ensp;·&ensp; <a href="#android">Android</a>&ensp;·&ensp; <a href="#linux">Linux</a>&ensp;·&ensp; <a href="#start">Как&nbsp;подключиться</a>&ensp;·&ensp; <a href="#english">English</a>
 </p>
 
 ## Windows
@@ -112,19 +114,128 @@ sudo usermod -aG avelir "$USER"
 
 </details>
 
-<a id="english"></a>
 <details>
 <summary><b>English · Downloads and setup</b></summary>
 
-Avelir is a VPN client. You need a subscription link from your provider or a server of your own.
+<a id="english"></a>
 
-- **Windows x64** — [Download the installer](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-Setup.exe) and run it.
-- **Android** — [Install from Google Play](https://play.google.com/store/apps/details?id=app.avelir.vpn) or [download the APK](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir.apk) for Android 7+ on ARM64 devices.
-- **Linux x64** — [Debian, Ubuntu and Mint](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.deb) · [Fedora](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.rpm) · [Arch](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.pkg.tar.zst). After installing, run `sudo usermod -aG avelir "$USER"`, sign out and sign back in.
+<p align="center">
+  <img src="media/avelir.png" alt="Avelir" width="100%">
+</p>
 
-Open **Add a provider**, paste your subscription link and select **Add**. Choose a server or use automatic selection, then tap **Connect**. Approve the system VPN prompt if asked.
+<p align="center">
+  <strong>Download Avelir -</strong> a VPN client for your subscription.
+</p>
 
-For help, email [support@adaptgroup.org](mailto:support@adaptgroup.org). Keep subscription links and QR codes private.
+<p align="center">
+  <a href="https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-Setup.exe"><img src="media/en/windows.png" width="226" alt="Download the Windows installer · EXE, x64"></a>
+  <a href="https://play.google.com/store/apps/details?id=app.avelir.vpn"><img src="media/en/play.png" width="226" alt="Install on Android from Google Play"></a>
+  <a href="https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir.apk"><img src="media/en/android.png" width="226" alt="Download the Android APK · ARM64"></a>
+</p>
+
+<p align="center">
+  <a href="#windows-1">Windows</a>&ensp;·&ensp; <a href="#android-1">Android</a>&ensp;·&ensp; <a href="#linux-1">Linux</a>&ensp;·&ensp; <a href="#connect">How&nbsp;to&nbsp;connect</a>&ensp;·&ensp; <a href="#russian">Русский</a>
+</p>
+
+## Windows
+
+| System | Download |
+| --- | --- |
+| Windows · x64 | [EXE installer](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-Setup.exe) |
+
+<details>
+<summary><b>How to install Avelir on your PC</b></summary>
+
+1. Download the installer and open your **Downloads** folder.
+2. Run `Avelir-Setup.exe`. You’ll need administrator rights to install Avelir.
+3. Follow the setup instructions. When installation is complete, open **Start** and select **Avelir**.
+
+</details>
+
+## Android
+
+| Installation method | Download |
+| --- | --- |
+| From the store | [Open Google Play](https://play.google.com/store/apps/details?id=app.avelir.vpn) |
+| Direct download · Android 7+ on ARM64 | [Download APK](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir.apk) |
+
+<details>
+<summary><b>How to install Avelir on your phone</b></summary>
+
+**From Google Play**
+
+1. Open the Avelir page in Google Play on your phone.
+2. Tap **Install**. Once installation is complete, tap **Open**.
+
+**If Google Play is unavailable**
+
+1. Download `Avelir.apk` to your phone.
+2. Open **Files**, go to **Downloads** and tap `Avelir.apk`.
+3. Tap **Install**, then **Open**.
+
+If you installed Avelir from Google Play, use the store for updates.
+
+</details>
+
+## Linux
+
+Choose your distribution. All three packages are for x64 computers.
+
+| Distribution | Download |
+| --- | --- |
+| Ubuntu, Debian, Linux Mint | [DEB package](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.deb) |
+| Fedora | [RPM package](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.rpm) |
+| Arch Linux | [pacman package](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.pkg.tar.zst) |
+
+<details>
+<summary><b>How to install Avelir on Linux and enable VPN access</b></summary>
+
+Open a terminal in the folder where you saved the package. Run only the command for your distribution.
+
+**Ubuntu, Debian, Linux Mint**
+```sh
+sudo apt install ./avelir.deb
+```
+
+**Fedora**
+```sh
+sudo dnf install ./avelir.rpm
+```
+
+**Arch Linux**
+```sh
+sudo pacman -U ./avelir.pkg.tar.zst
+```
+
+After installation, add your user account to the group that manages VPN connections.
+
+```sh
+sudo usermod -aG avelir "$USER"
+```
+
+Sign out of Linux and sign back in. Open Avelir from the applications menu.
+
+</details>
+
+<a id="connect"></a>
+## Your first connection
+
+1. Copy the subscription link from your VPN provider.
+2. Open Avelir, select **Add a provider**, paste the link and select **Add**.
+3. Keep **Automatic** selected or choose a server yourself. Select **Connect** and approve the system VPN prompt if it appears.
+
+<details>
+<summary><b>Where do I get a link? What if I can’t connect?</b></summary>
+
+Your VPN provider usually lists the subscription link in your account or sends it to you when you subscribe. If you run your own server, you can add its link instead.
+
+If you see an error, email [support@adaptgroup.org](mailto:support@adaptgroup.org) with your operating system, Avelir version and the error message. Hide subscription links, keys and QR codes in screenshots.
+
+</details>
+
+---
+
+[All releases](https://github.com/AdaptGroup-LLC/Avelir/releases) · [SHA-256 checksums](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/SHA256SUMS.txt) · [Support](mailto:support@adaptgroup.org) · [Privacy policy](https://avelir.app/privacy/)
 
 </details>
 
