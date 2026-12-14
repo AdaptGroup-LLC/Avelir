@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#windows">Windows</a>&ensp;·&ensp; <a href="#android">Android</a>&ensp;·&ensp; <a href="#linux">Linux</a>&ensp;·&ensp; <a href="#start">Как&nbsp;подключиться</a>&ensp;·&ensp; <a href="#english">English</a>
+  <a href="#windows">Windows</a>&ensp;·&ensp; <a href="#android">Android</a>&ensp;·&ensp; <a href="#linux">Linux</a>&ensp;·&ensp; <a href="#start">Как&nbsp;подключиться</a>&ensp;·&ensp; <a href="#user-content-english">English</a>
 </p>
 
 ## Windows
