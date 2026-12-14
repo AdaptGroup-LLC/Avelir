@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Скачать Avelir</strong><br>
-  VPN-клиент для вашей подписки. Серверы в приложение не входят.
+  <strong>Скачать Avelir -</strong> VPN-клиент для вашей подписки.
 </p>
 
 <p align="center">
@@ -14,17 +13,52 @@
 </p>
 
 <p align="center">
-  <a href="#linux">Скачать для Linux</a>　·　<a href="#start">Как подключиться</a>　·　<a href="#english">English</a>
+  <a href="#windows">Windows</a> · <a href="#android">Android</a> · <a href="#linux">Linux</a> · <a href="#start">Как подключиться</a> · <a href="#english">English</a>
 </p>
 
-**На компьютере** скачайте [установщик Windows](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-Setup.exe), откройте `Avelir-Setup.exe` и следуйте подсказкам.
+## Windows
 
-**На телефоне** проще всего установить Avelir через [Google Play](https://play.google.com/store/apps/details?id=app.avelir.vpn). Если магазин недоступен, скачайте [APK для Android](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir.apk) и откройте его в «Загрузках». APK подходит для устройств ARM64 с Android 7 и новее.
+| Система | Скачать |
+| --- | --- |
+| Windows · x64 | [Установщик EXE](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-Setup.exe) |
 
-<a id="linux"></a>
+<details>
+<summary><b>Как установить на компьютере</b></summary>
+
+1. Скачайте установщик и откройте папку «Загрузки».
+2. Запустите `Avelir-Setup.exe`. Для установки потребуются права администратора.
+3. Следуйте подсказкам мастера. После установки откройте меню «Пуск» и выберите **Avelir**.
+
+</details>
+
+## Android
+
+| Способ установки | Скачать |
+| --- | --- |
+| Через магазин | [Открыть Google Play](https://play.google.com/store/apps/details?id=app.avelir.vpn) |
+| Без магазина · Android 7+ и ARM64 | [Скачать APK](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir.apk) |
+
+<details>
+<summary><b>Как установить на телефоне</b></summary>
+
+**Через Google Play**
+
+1. Откройте страницу Avelir в Google Play на телефоне.
+2. Нажмите **«Установить»**, дождитесь окончания загрузки и нажмите **«Открыть»**.
+
+**Если Google Play недоступен**
+
+1. Скачайте `Avelir.apk` на телефон.
+2. Откройте приложение «Файлы», перейдите в «Загрузки» и нажмите на `Avelir.apk`.
+3. Выберите **«Установить»**, затем **«Открыть»**.
+
+Если Avelir уже установлен из Google Play, обновляйте его через магазин.
+
+</details>
+
 ## Linux
 
-Выберите свою систему. Все три пакета предназначены для компьютеров x64.
+Выберите свой дистрибутив. Все пакеты подходят для компьютеров x64.
 
 | Система | Скачать |
 | --- | --- |
@@ -33,7 +67,7 @@
 | Arch Linux | [Пакет для pacman](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.pkg.tar.zst) |
 
 <details>
-<summary><b>Установка в Linux и доступ к VPN</b></summary>
+<summary><b>Как установить в Linux и разрешить подключение к VPN</b></summary>
 
 Откройте терминал в папке со скачанным файлом. Выполните только команду для вашей системы.
 
