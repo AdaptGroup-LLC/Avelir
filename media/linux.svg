@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="148" viewBox="0 0 452 148" role="img" aria-labelledby="title">
+  <title id="title">Linux · AppImage · x64</title>
+  <rect x="1" y="1" width="450" height="146" rx="29" fill="#161718" stroke="#424447" stroke-width="2"/>
+  <g fill="#f7f8fa">
+    <path d="M66 40c-10 0-14 8-14 18 0 7-5 12-9 19-3 5-5 13-2 17l6-5c-1-4 3-10 6-13-2 5-3 10-1 14l7 10c3 3 11 3 14 0l7-10c2-4 1-9-1-14 3 3 7 9 6 13l6 5c3-4 1-12-2-17-4-7-9-12-9-19 0-10-4-18-14-18Z"/>
+    <path d="M46 92c-2 4-8 3-8 6l1 5 14 4c4 1 6-2 4-5l-7-10q-2-3-4 0Zm40 0c2 4 8 3 8 6l-1 5-14 4c-4 1-6-2-4-5l7-10q2-3 4 0Z"/>
+  </g>
+  <g fill="#161718">
+    <ellipse cx="61" cy="55" rx="2.3" ry="3.7"/>
+    <ellipse cx="71" cy="55" rx="2.3" ry="3.7"/>
+    <path d="M58 62q8-7 16 0l-8 5Z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="120" y="68" fill="#fff" font-size="37" font-weight="700" letter-spacing="-1">Linux</text>
+    <text x="120" y="110" fill="#bfc1c6" font-size="25" font-weight="500">AppImage · x64</text>
+  </g>
+  <path d="M403 62v17m-8-7 8 8 8-8m-20 10v5h24v-5" stroke="#d2d4d8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
