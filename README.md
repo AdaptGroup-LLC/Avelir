@@ -10,6 +10,10 @@
 
 <p align="center">
   <a href="https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-Setup.exe"><img src="media/windows.png" width="226" alt="Скачать для Windows · EXE, x64"></a>
+  <a href="https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-x86_64.AppImage"><img src="media/linux.svg" width="226" alt="Скачать для Linux · AppImage, x64"></a>
+</p>
+
+<p align="center">
   <a href="https://play.google.com/store/apps/details?id=app.avelir.vpn"><img src="media/play.png" width="226" alt="Установить на Android из Google Play"></a>
   <a href="https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir.apk"><img src="media/android.png" width="226" alt="Скачать для Android · APK, ARM64"></a>
 </p>
@@ -60,16 +64,34 @@
 
 ## Linux
 
-Выберите свой дистрибутив. Все пакеты подходят для компьютеров x64.
+**[Скачать AppImage для Linux x64](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-x86_64.AppImage)** · Ubuntu, Debian, Linux Mint, Fedora и Arch Linux
+
+В свойствах файла разрешите запуск как программы и откройте его двойным щелчком. При первом запуске подтвердите установку службы VPN и разрешите доступ к ней. Сам Avelir запускайте без `sudo`.
+
+<details>
+<summary><b>Запуск AppImage из терминала, требования и удаление</b></summary>
+
+Откройте терминал в папке загрузок и выполните
+
+```sh
+chmod +x Avelir-x86_64.AppImage
+./Avelir-x86_64.AppImage
+```
+
+Нужны glibc 2.34 или новее, GTK 3 и systemd. Для установки службы нужны pkexec и графический агент polkit. При ошибке FUSE попробуйте `./Avelir-x86_64.AppImage --appimage-extract-and-run`.
+
+Если Avelir уже установлен из пакета, AppImage использует его службу. Удаление файла AppImage оставляет службу в системе. Чтобы удалить установленную через AppImage службу, отключите VPN, закройте Avelir и удалите пакет `avelir-service` через менеджер пакетов.
+
+</details>
+
+<details>
+<summary><b>Другие способы установки для Linux x64 · DEB, RPM и pacman</b></summary>
 
 | Система | Скачать |
 | --- | --- |
 | Ubuntu, Debian, Linux Mint | [Пакет DEB](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.deb) |
 | Fedora | [Пакет RPM](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.rpm) |
 | Arch Linux | [Пакет для pacman](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.pkg.tar.zst) |
-
-<details>
-<summary><b>Как установить в Linux и разрешить подключение к VPN</b></summary>
 
 Откройте терминал в папке со скачанным файлом. Выполните только команду для вашей системы.
 
@@ -129,6 +151,10 @@ sudo usermod -aG avelir "$USER"
 
 <p align="center">
   <a href="https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-Setup.exe"><img src="media/en/windows.png" width="226" alt="Download the Windows installer · EXE, x64"></a>
+  <a href="https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-x86_64.AppImage"><img src="media/linux.svg" width="226" alt="Download for Linux · AppImage, x64"></a>
+</p>
+
+<p align="center">
   <a href="https://play.google.com/store/apps/details?id=app.avelir.vpn"><img src="media/en/play.png" width="226" alt="Install on Android from Google Play"></a>
   <a href="https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir.apk"><img src="media/en/android.png" width="226" alt="Download the Android APK · ARM64"></a>
 </p>
@@ -179,16 +205,34 @@ If you installed Avelir from Google Play, use the store for updates.
 
 ## Linux
 
-Choose your distribution. All three packages are for x64 computers.
+**[Download the Linux x64 AppImage](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/Avelir-x86_64.AppImage)** · Ubuntu, Debian, Linux Mint, Fedora and Arch Linux
+
+Open the file properties, allow execution as a program and double-click the file. On first launch, approve installation of the VPN service and grant access to it. Run Avelir without `sudo`.
+
+<details>
+<summary><b>Running the AppImage from a terminal, requirements and removal</b></summary>
+
+Open a terminal in your downloads folder and run
+
+```sh
+chmod +x Avelir-x86_64.AppImage
+./Avelir-x86_64.AppImage
+```
+
+You need glibc 2.34 or later, GTK 3 and systemd. Service setup requires pkexec and a graphical polkit agent. If you see a FUSE error, try `./Avelir-x86_64.AppImage --appimage-extract-and-run`.
+
+If you already installed Avelir using a native package, the AppImage uses its service. Deleting the AppImage leaves the service installed. To remove the service installed by the AppImage, disconnect the VPN, quit Avelir and uninstall `avelir-service` with your package manager.
+
+</details>
+
+<details>
+<summary><b>Other Linux x64 installation options · DEB, RPM and pacman</b></summary>
 
 | Distribution | Download |
 | --- | --- |
 | Ubuntu, Debian, Linux Mint | [DEB package](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.deb) |
 | Fedora | [RPM package](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.rpm) |
 | Arch Linux | [pacman package](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/avelir.pkg.tar.zst) |
-
-<details>
-<summary><b>How to install Avelir on Linux and enable VPN access</b></summary>
 
 Open a terminal in the folder where you saved the package. Run only the command for your distribution.
 
@@ -235,10 +279,10 @@ If you see an error, email [support@adaptgroup.org](mailto:support@adaptgroup.or
 
 ---
 
-[All releases](https://github.com/AdaptGroup-LLC/Avelir/releases) · [SHA-256 checksums](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/SHA256SUMS.txt) · [Support](mailto:support@adaptgroup.org) · [Privacy policy](https://avelir.app/privacy/)
+[All releases](https://github.com/AdaptGroup-LLC/Avelir/releases) · [SHA-256 checksums](https://github.com/AdaptGroup-LLC/Avelir/releases/latest) · [Support](mailto:support@adaptgroup.org) · [Privacy policy](https://avelir.app/privacy/)
 
 </details>
 
 ---
 
-[Все версии](https://github.com/AdaptGroup-LLC/Avelir/releases) · [Суммы SHA-256](https://github.com/AdaptGroup-LLC/Avelir/releases/latest/download/SHA256SUMS.txt) · [Поддержка](mailto:support@adaptgroup.org) · [Конфиденциальность](https://avelir.app/privacy/)
+[Все версии](https://github.com/AdaptGroup-LLC/Avelir/releases) · [Суммы SHA-256](https://github.com/AdaptGroup-LLC/Avelir/releases/latest) · [Поддержка](mailto:support@adaptgroup.org) · [Конфиденциальность](https://avelir.app/privacy/)
